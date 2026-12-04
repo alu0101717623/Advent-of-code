@@ -3,7 +3,7 @@
 #include <string>
 
 int main(int argc, char* argv[]) {
-  // ---- PARTE 1 ----
+  // ---- PARTE 2 ----
   std::ifstream input(argv[1]);
   int total{0};
   std::string line;
